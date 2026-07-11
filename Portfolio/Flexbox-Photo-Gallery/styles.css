@@ -1,0 +1,59 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: #0d0d0f;
+  color: #e5e5e5;
+}
+
+/* HEADER */
+.header {
+  text-align: center;
+  text-transform: uppercase;
+  padding: 32px;
+  background: #111218;
+  color: #dcdcdc;
+  border-bottom: 2px solid #2a2a2f;
+  letter-spacing: 3px;
+  font-weight: 300;
+}
+
+/* GALLERY */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 22px;
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* IMAGES */
+.gallery img {
+  width: 100%;
+  max-width: 350px;
+
+  /* stabiler als feste height */
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+
+  border-radius: 10px;
+
+  filter: brightness(0.82) contrast(0.9) saturate(0.85);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.45);
+
+  transition: transform 0.35s ease,
+              box-shadow 0.35s ease,
+              filter 0.35s ease;
+}
+
+/* HOVER EFFECT */
+.gallery img:hover {
+  transform: scale(1.04);
+  filter: brightness(0.95) contrast(1) saturate(1);
+  box-shadow: 0 14px 28px rgba(0,0,0,0.55);
+}
